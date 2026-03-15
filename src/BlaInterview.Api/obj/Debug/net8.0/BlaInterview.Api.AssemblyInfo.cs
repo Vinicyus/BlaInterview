@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BlaInterview.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3cdbfa6af3733be3b2b56ac4caff96fff5a2076a")]
 [assembly: System.Reflection.AssemblyProductAttribute("BlaInterview.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BlaInterview.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
