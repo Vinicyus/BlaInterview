@@ -1,0 +1,15 @@
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\bin\Debug\net8.0\BlaInterview.Application.deps.json
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\bin\Debug\net8.0\BlaInterview.Application.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\bin\Debug\net8.0\BlaInterview.Application.pdb
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\bin\Debug\net8.0\BlaInterview.Domain.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\bin\Debug\net8.0\BlaInterview.Domain.pdb
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\obj\Debug\net8.0\BlaInterview.Application.csproj.AssemblyReference.cache
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\obj\Debug\net8.0\BlaInterview.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\obj\Debug\net8.0\BlaInterview.Application.AssemblyInfoInputs.cache
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\obj\Debug\net8.0\BlaInterview.Application.AssemblyInfo.cs
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\obj\Debug\net8.0\BlaInterview.Application.csproj.CoreCompileInputs.cache
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\obj\Debug\net8.0\BlaInter.FEDC16FD.Up2Date
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\obj\Debug\net8.0\BlaInterview.Application.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\obj\Debug\net8.0\refint\BlaInterview.Application.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\obj\Debug\net8.0\BlaInterview.Application.pdb
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Application\obj\Debug\net8.0\ref\BlaInterview.Application.dll

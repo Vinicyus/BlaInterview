@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "F0l9oJQP2m8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vinic\\source\\repos\\BlaInterview\\src\\BlaInterview.Application\\BlaInterview.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vinic\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.5\\microsoft.extensions.configuration.abstractions.10.0.5.nupkg.sha512",
+    "C:\\Users\\vinic\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.5\\microsoft.extensions.primitives.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

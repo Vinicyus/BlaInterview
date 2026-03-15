@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new:*)",
+      "Bash(dotnet sln:*)",
+      "Bash(dotnet add:*)",
+      "Bash(rm c:/Users/vinic/source/repos/BlaInterview/src/BlaInterview.Domain/Class1.cs c:/Users/vinic/source/repos/BlaInterview/src/BlaInterview.Application/Class1.cs c:/Users/vinic/source/repos/BlaInterview/src/BlaInterview.Infrastructure/Class1.cs)",
+      "Bash(rm c:/Users/vinic/source/repos/BlaInterview/src/BlaInterview.Api/Controllers/WeatherForecastController.cs c:/Users/vinic/source/repos/BlaInterview/src/BlaInterview.Api/WeatherForecast.cs)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet test:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}

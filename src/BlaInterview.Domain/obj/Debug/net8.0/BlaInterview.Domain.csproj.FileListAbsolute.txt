@@ -1,0 +1,11 @@
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\bin\Debug\net8.0\BlaInterview.Domain.deps.json
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\bin\Debug\net8.0\BlaInterview.Domain.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\bin\Debug\net8.0\BlaInterview.Domain.pdb
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\obj\Debug\net8.0\BlaInterview.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\obj\Debug\net8.0\BlaInterview.Domain.AssemblyInfoInputs.cache
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\obj\Debug\net8.0\BlaInterview.Domain.AssemblyInfo.cs
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\obj\Debug\net8.0\BlaInterview.Domain.csproj.CoreCompileInputs.cache
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\obj\Debug\net8.0\BlaInterview.Domain.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\obj\Debug\net8.0\refint\BlaInterview.Domain.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\obj\Debug\net8.0\BlaInterview.Domain.pdb
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Domain\obj\Debug\net8.0\ref\BlaInterview.Domain.dll

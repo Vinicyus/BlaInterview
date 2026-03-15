@@ -1,0 +1,17 @@
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\bin\Debug\net8.0\BlaInterview.Infrastructure.deps.json
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\bin\Debug\net8.0\BlaInterview.Infrastructure.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\bin\Debug\net8.0\BlaInterview.Infrastructure.pdb
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\bin\Debug\net8.0\BlaInterview.Application.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\bin\Debug\net8.0\BlaInterview.Domain.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\bin\Debug\net8.0\BlaInterview.Domain.pdb
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\bin\Debug\net8.0\BlaInterview.Application.pdb
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\obj\Debug\net8.0\BlaInterview.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\obj\Debug\net8.0\BlaInterview.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\obj\Debug\net8.0\BlaInterview.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\obj\Debug\net8.0\BlaInterview.Infrastructure.AssemblyInfo.cs
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\obj\Debug\net8.0\BlaInterview.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\obj\Debug\net8.0\BlaInter.D781A4B3.Up2Date
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\obj\Debug\net8.0\BlaInterview.Infrastructure.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\obj\Debug\net8.0\refint\BlaInterview.Infrastructure.dll
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\obj\Debug\net8.0\BlaInterview.Infrastructure.pdb
+C:\Users\vinic\source\repos\BlaInterview\src\BlaInterview.Infrastructure\obj\Debug\net8.0\ref\BlaInterview.Infrastructure.dll
